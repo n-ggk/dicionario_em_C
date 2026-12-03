@@ -1,0 +1,11 @@
+# Artefatos de compilacao
+*.o
+*.d
+
+# Binarios
+dicionario
+testes
+testes_asan
+
+# Arquivos temporarios
+*.tmp
